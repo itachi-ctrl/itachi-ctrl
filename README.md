@@ -16,7 +16,6 @@
   - 🔐 President, OWASP Club
   - 💻 Specializing in Cybersecurity & Open Source Development
   - 🤖 Machine Learning & Android Development Enthusiast
-  - 🐧 Linux & Web Security Expert
 
   <br clear="both">
 
@@ -28,11 +27,7 @@
     <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="65" height="65" style="margin: 10px;" />
     <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="Java" width="65" height="65" style="margin: 10px;" />
     <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="65" height="65" style="margin: 10px;" />
-    <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="TypeScript" width="65" height="65" style="margin: 10px;" />
-    <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="C++" width="65" height="65" style="margin: 10px;" />
-    <img src="https://skillicons.dev/icons?i=go&theme=dark" alt="Go" width="65" height="65" style="margin: 10px;" />
-    <img src="https://skillicons.dev/icons?i=rust&theme=dark" alt="Rust" width="65" height="65" style="margin: 10px;" />
-    <img src="https://skillicons.dev/icons?i=php&theme=dark" alt="PHP" width="65" height="65" style="margin: 10px;" />
+    <img src="https://skillicons.dev/icons?i=c&theme=dark" alt="C" width="65" height="65" style="margin: 10px;" />
     <img src="https://skillicons.dev/icons?i=ruby&theme=dark" alt="Ruby" width="65" height="65" style="margin: 10px;" />
     <img src="https://skillicons.dev/icons?i=swift&theme=dark" alt="Swift" width="65" height="65" style="margin: 10px;" />
     <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="65" height="65" style="margin: 10px;" />
@@ -41,15 +36,11 @@
     <img src="https://skillicons.dev/icons?i=dart&theme=dark" alt="Dart" width="65" height="65" style="margin: 10px;" />
     <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" width="65" height="65" style="margin: 10px;" />
     <img src="https://techstack-generator.vercel.app/django-icon.svg" alt="Django" width="65" height="65" style="margin: 10px;" />
-    <img src="https://skillicons.dev/icons?i=express&theme=dark" alt="Express" width="65" height="65" style="margin: 10px;" />
-    <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" alt="FastAPI" width="65" height="65" style="margin: 10px;" />
     <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="MySQL" width="65" height="65" style="margin: 10px;" />
     <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="MongoDB" width="65" height="65" style="margin: 10px;" />
     <img src="https://skillicons.dev/icons?i=postgresql&theme=dark" alt="PostgreSQL" width="65" height="65" style="margin: 10px;" />
     <img src="https://skillicons.dev/icons?i=sqlite&theme=dark" alt="SQLite" width="65" height="65" style="margin: 10px;" />
     <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="AWS" width="65" height="65" style="margin: 10px;" />
-    <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="65" height="65" style="margin: 10px;" />
-    <img src="https://techstack-generator.vercel.app/kubernetes-icon.svg" alt="Kubernetes" width="65" height="65" style="margin: 10px;" />
     <img src="https://skillicons.dev/icons?i=gcp&theme=dark" alt="Google Cloud" width="65" height="65" style="margin: 10px;" />
     <img src="https://skillicons.dev/icons?i=azure&theme=dark" alt="Azure" width="65" height="65" style="margin: 10px;" />
     <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="65" height="65" style="margin: 10px;" />
@@ -92,6 +83,21 @@
     <img src="https://github-profile-trophy.vercel.app/?username=itachi-ctrl&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4" alt="GitHub Trophies" />
   </div>
 
+  ## 🥇 Achievements & Awards
+
+  <div align="center">
+  <table>
+    <tr>
+      <td align="center">�🥇</td>
+      <td><b>1st Prize — VCC 2K26 (Veltech Cyber Catalyst)</b><br><sub>Organized by CyberCrews Club, Veltech University</sub></td>
+    </tr>
+    <tr>
+      <td align="center">�🥈</td>
+      <td><b>2nd Prize — Codebreach Battle</b><br><sub>Organized by OWASP Kare</sub></td>
+    </tr>
+  </table>
+  </div>
+
   ## 🎯 Current Focus
 
   <div align="center">
@@ -127,11 +133,11 @@
   <div align="center">
   
   <h3>Let's Connect!</h3>
-  <a href="https://www.linkedin.com/in/yourprofile/">
+  <a href="https://www.linkedin.com/in/itachi09">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="35" />
   </a>
   &nbsp;&nbsp;
-  <a href="mailto:youremail@gmail.com">
+  <a href="mailto:itachi90605@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="35" />
   </a>
   &nbsp;&nbsp;
