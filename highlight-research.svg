@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="200" height="100" viewBox="0 0 200 100" role="img" aria-label="Cybersecurity Research">
-<title>Cybersecurity Research</title>
-<style>.s{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace}
-.pulse{animation:pulse 4s ease-in-out infinite}@keyframes pulse{50%{opacity:.35}}
-.flow{stroke-dasharray:6 10;animation:flow 6s linear infinite}@keyframes flow{to{stroke-dashoffset:-64}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<path d="M1 1H185L199 15V99H15L1 85Z" fill="#080612" stroke="#171321" stroke-width="2"/><path d="M1 1H185L199 15V99H15L1 85Z" fill="none" stroke="#8B5CF6" stroke-opacity=".55"/><path class="pulse" d="M1 34V1H70" fill="none" stroke="#8B5CF6" stroke-width="3"/><circle class="pulse" style="animation-delay:2s" cx="100" cy="24" r="5" fill="#8B5CF6"/><text x="100" y="58" class="s" font-size="17" font-weight="700" fill="#EDEBFF" text-anchor="middle" letter-spacing="0">Cybersecurity</text><text x="100" y="80" class="m" font-size="13" font-weight="600" fill="#8B5CF6" text-anchor="middle" letter-spacing="1">Research</text>
-</svg>
