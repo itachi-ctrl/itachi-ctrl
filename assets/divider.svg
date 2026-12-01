@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="28" viewBox="0 0 854 28" role="img" aria-label="Section divider">
+<title>Section divider</title>
+<style>.s{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace}
+.pulse{animation:pulse 4s ease-in-out infinite}@keyframes pulse{50%{opacity:.35}}
+.flow{stroke-dasharray:6 10;animation:flow 6s linear infinite}@keyframes flow{to{stroke-dashoffset:-64}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<path d="M20 14H370M484 14H834" stroke="#8B5CF6" stroke-opacity=".6"/>
+<path class="flow" d="M20 14H370" stroke="#FF2E93" stroke-width="2"/><path class="flow" d="M834 14H484" stroke="#FF2E93" stroke-width="2"/>
+<path d="M427 4L437 14L427 24L417 14Z" fill="#080612" stroke="#A855F7" stroke-width="2"/><circle class="pulse" cx="427" cy="14" r="3" fill="#FF2E93"/>
+<circle cx="396" cy="14" r="2.5" fill="#C4B5FD"/><circle cx="458" cy="14" r="2.5" fill="#C4B5FD"/>
+</svg>
