@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="112" viewBox="0 0 400 112" role="img" aria-label="Vice Chair, IEEE Educational Society">
-<title>Vice Chair, IEEE Educational Society</title>
-<style>.s{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace}
-.pulse{animation:pulse 4s ease-in-out infinite}@keyframes pulse{50%{opacity:.35}}
-.flow{stroke-dasharray:6 10;animation:flow 6s linear infinite}@keyframes flow{to{stroke-dashoffset:-64}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<path d="M1 1H381L399 19V111H19L1 93Z" fill="#080612" stroke="#171321" stroke-width="2"/><path d="M1 1H381L399 19V111H19L1 93Z" fill="none" stroke="#C4B5FD" stroke-opacity=".55"/><path class="pulse" d="M1 34V1H70" fill="none" stroke="#C4B5FD" stroke-width="3"/><text x="24" y="36" class="m" font-size="12" font-weight="700" fill="#C4B5FD" text-anchor="start" letter-spacing="3">VICE CHAIR</text><text x="24" y="68" class="s" font-size="22" font-weight="700" fill="#EDEBFF" text-anchor="start" letter-spacing="0">IEEE Educational Society</text><text x="376" y="96" class="m" font-size="30" font-weight="800" fill="#C4B5FD" text-anchor="end" letter-spacing="0">04</text>
-</svg>
