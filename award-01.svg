@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="150" viewBox="0 0 400 150" role="img" aria-label="FIRST PRIZE: VCC Cyber Catalyst 2K26, organized by Vel Tech University">
-<title>FIRST PRIZE: VCC Cyber Catalyst 2K26, organized by Vel Tech University</title>
-<style>.s{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace}
-.pulse{animation:pulse 4s ease-in-out infinite}@keyframes pulse{50%{opacity:.35}}
-.flow{stroke-dasharray:6 10;animation:flow 6s linear infinite}@keyframes flow{to{stroke-dashoffset:-64}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<path d="M1 1H381L399 19V149H19L1 131Z" fill="#080612" stroke="#171321" stroke-width="2"/><path d="M1 1H381L399 19V149H19L1 131Z" fill="none" stroke="#FF2E93" stroke-opacity=".55"/><path class="pulse" d="M1 34V1H70" fill="none" stroke="#FF2E93" stroke-width="3"/><circle cx="52" cy="62" r="30" fill="#171321" stroke="#FF2E93" stroke-width="2"/><text x="52" y="73" class="s" font-size="30" font-weight="400" fill="#EDEBFF" text-anchor="middle" letter-spacing="0">🥇</text><text x="100" y="48" class="m" font-size="13" font-weight="700" fill="#FF2E93" text-anchor="start" letter-spacing="3">FIRST PRIZE</text><text x="100" y="78" class="s" font-size="20" font-weight="700" fill="#EDEBFF" text-anchor="start" letter-spacing="0">VCC Cyber Catalyst 2K26</text><path class="flow" d="M24 108H376" stroke="#FF2E93"/><text x="24" y="132" class="s" font-size="13" font-weight="400" fill="#C4B5FD" text-anchor="start" letter-spacing="0">Organized by Vel Tech University</text>
-</svg>
