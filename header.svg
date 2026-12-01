@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="220" viewBox="0 0 854 220" role="img" aria-label="ITACHI-CTRL - BEYOND THE CODE. BEYOND THE THREAT.">
+<title>ITACHI-CTRL - BEYOND THE CODE. BEYOND THE THREAT.</title>
+<style>.s{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace}
+.pulse{animation:pulse 4s ease-in-out infinite}@keyframes pulse{50%{opacity:.35}}
+.flow{stroke-dasharray:6 10;animation:flow 6s linear infinite}@keyframes flow{to{stroke-dashoffset:-64}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="g" x1="0" x2="1" y2="1"><stop stop-color="#080612"/><stop offset=".62" stop-color="#171321"/><stop offset=".86" stop-color="#8B5CF6"/><stop offset="1" stop-color="#FF2E93"/></linearGradient></defs>
+<rect width="854" height="220" rx="14" fill="url(#g)"/><path class="flow" d="M40 198H814" stroke="#A855F7" stroke-width="2"/>
+<text x="427" y="101.2" class="s" font-size="48" font-weight="800" fill="#EDEBFF" text-anchor="middle" letter-spacing="3">ITACHI-CTRL</text><text x="427" y="149.60000000000002" class="m" font-size="15" font-weight="400" fill="#C4B5FD" text-anchor="middle" letter-spacing="3">BEYOND THE CODE. BEYOND THE THREAT.</text>
+</svg>

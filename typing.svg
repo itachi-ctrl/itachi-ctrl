@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="50" viewBox="0 0 600 50" role="img" aria-label="Cybersecurity Engineer, Software Developer, Security Researcher">
+<title>Cybersecurity Engineer, Software Developer, Security Researcher</title>
+<style>.s{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace}
+.pulse{animation:pulse 4s ease-in-out infinite}@keyframes pulse{50%{opacity:.35}}
+.flow{stroke-dasharray:6 10;animation:flow 6s linear infinite}@keyframes flow{to{stroke-dashoffset:-64}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="600" height="50" rx="8" fill="#080612"/><text x="300" y="31" class="m" font-size="16" font-weight="600" fill="#C4B5FD" text-anchor="middle" letter-spacing="0">Cybersecurity Engineer · Developer · Researcher</text>
+</svg>
