@@ -44,7 +44,6 @@ I am a cybersecurity-focused software engineer who cares about building applicat
 <img src="./assets/lead-01.svg" width="400" alt="President, OWASP KARE Student Chapter">
 <img src="./assets/lead-02.svg" width="400" alt="President, CyberNerds KARE Student Chapter">
 <img src="./assets/lead-03.svg" width="400" alt="Chairperson, IEEE Computer Society">
-<img src="./assets/lead-04.svg" width="400" alt="Vice Chair, IEEE Educational Society">
 
 </div>
 
